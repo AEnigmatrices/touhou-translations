@@ -27,7 +27,7 @@ jobs:
             - name: Setup pnpm and Node.js
               uses: pnpm/setup@v3
               with:
-                  runtime: node@24
+                  runtime: node@26
                   cache: true
                   cache-dependency-path: pnpm-lock.yaml
                   install: false

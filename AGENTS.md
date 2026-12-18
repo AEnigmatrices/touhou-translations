@@ -82,7 +82,7 @@ request from the owner.
   year/month paths, valid artist and character references, portrait assets,
   unique sort orders, and complete gallery URLs. Preserve unchanged fields
   when the owner requests a narrowly scoped correction.
-- Use Node.js 24 and the pnpm version pinned in `package.json`. Run
+- Use Node.js 26 and the pnpm version pinned in `package.json`. Run
   `pnpm install --frozen-lockfile`, `pnpm run test`, `pnpm run build`,
   `pnpm exec playwright install chromium`, and `pnpm run test:e2e`.
   GitHub's pull-request workflow runs the same verification.

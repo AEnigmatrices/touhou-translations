@@ -36,7 +36,7 @@ The project collects manually translated Touhou fan art and comics while preserv
 
 ## Development
 
-Node.js 24 is the supported development runtime. Use the pnpm version pinned by the `packageManager` field in `package.json` (currently pnpm 12.29.0).
+Node.js 26 is the supported development runtime. Use the pnpm version pinned by the `packageManager` field in `package.json` (currently pnpm 12.29.0).
 
 Install dependencies:
 
